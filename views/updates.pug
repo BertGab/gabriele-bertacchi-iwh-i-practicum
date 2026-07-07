@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Aggiungi un nuovo personaggio
+
+    form(action='/update-cobj', method='POST')
+      label(for='name') Nome
+      input(type='text', name='name', id='name', required)
+
+      label(for='classe') Classe
+      input(type='text', name='classe', id='classe', required)
+
+      label(for='livello') Livello
+      input(type='number', name='livello', id='livello', required)
+
+      label(for='background') Background
+      textarea(name='background', id='background')
+
+      button(type='submit') Salva personaggio
+
+    a(href='/') Return to the homepage

@@ -4,7 +4,13 @@ This repository is for the Integrating With HubSpot I: Foundations course. This 
 
 To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
 
-**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/l/objects/${custom-obj-number}/views/all/list
+## Custom Object List View
+
+Since custom objects require a HubSpot Sales Hub Enterprise subscription (not available on this developer test account), 
+this practicum uses the standard **Companies** object as a stand-in, with three custom properties added: 
+`classe`, `livello`, `background`, plus the built-in `name` property satisfying the "Name" string property requirement.
+
+**Put your HubSpot developer test account custom objects URL link here:** https://app-eu1.hubspot.com/contacts/148823775/objects/0-2/views/all/list
 
 ___
 ## Tips:

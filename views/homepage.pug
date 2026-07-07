@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Personaggi
+
+    a(href='/update-cobj') Add to this table
+
+    table
+      thead
+        tr
+          th Nome
+          th Classe
+          th Livello
+          th Background
+      tbody
+        each character in data
+          tr
+            td= character.properties.name
+            td= character.properties.classe
+            td= character.properties.livello
+            td= character.properties.background
